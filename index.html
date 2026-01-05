@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tarea DOM</title>
+  <style>
+    .resaltado { color: rgb(0, 68, 255); font-weight: bold; }
+    .oculto { display: none; }
+    .caja { border: 1px solid #333; padding: 20px; margin: 10px; }
+  </style>
+</head>
+<body>
+  <h1 id="titulo">Manipulación del DOM</h1>
+  <p class="parrafo">Primer párrafo</p>
+  <p class="parrafo">Segundo párrafo</p>
+  <p class="parrafo">Tercer párrafo</p>
+
+  <div id="contenedor" class="caja">Soy un div clickeable</div>
+  <button id="boton">Soy un botón</button>
+
+  <input type="password" id="passwordInput" placeholder="Ingresa tu password">
+
+  <form id="formulario">
+    <input type="text" name="user" placeholder="Usuario">
+    <input type="password" name="password" placeholder="Contraseña">
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div id="contenedorTitulo"></div>
+  <div id="contenedorImagen"></div>
+
+  <p id="paraEliminar">Este párrafo será eliminado</p>
+
+  <script src="dom.js"></script>
+</body>
+</html>
